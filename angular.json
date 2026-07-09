@@ -69,9 +69,6 @@
         "serve": {
           "builder": "@angular-builders/custom-webpack:dev-server",
           "options": {
-            "customWebpackConfig": {
-              "path": "./webpack.config.js"
-            },  
             "browserTarget": "finance-app:build",
             "proxyConfig": "src/proxy.conf.json"
           },
